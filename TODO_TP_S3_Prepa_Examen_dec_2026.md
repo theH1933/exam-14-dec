@@ -45,10 +45,10 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [X] | Dépôt Git créé et partagé avec l'enseignant | | Fait | |
-| [X] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | Fait | |
-| [X] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | Fait | |
-| [X] | Connexion à la base configurée et testée | | Fait | |
+| [X] | Dépôt Git créé et partagé avec l'enseignant | hans| Fait | |
+| [X] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | ny avo| Fait | |
+| [X] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | Fait |ny avo |
+| [X] | Connexion à la base configurée et testée | hans | Fait | |
 | [X] | Répartition des tâches entre les deux membres du binôme | | En cours | |
 | [X] | Lecture complète du sujet et liste des questions au besoin | | Fait | |
 
@@ -56,10 +56,10 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
+| [X] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
 | [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
-| [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
+| [X] | Modèle logique de données (MLD) rédigé | | À faire | |
+| [X] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
 | [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
 | [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
 | [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
