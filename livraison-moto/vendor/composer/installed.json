@@ -44,7 +44,6 @@
                 "twig/twig": "Twig template engine (recommended for apps, e.g. flightphp/skeleton)"
             },
             "time": "2026-10-27T13:05:27+00:00",
-            "published-time": "2026-10-27T13:06:34+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {

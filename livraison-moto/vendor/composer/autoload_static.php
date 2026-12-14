@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInitd61a0cb6fcf6ab3ffe7746c206409094
+class ComposerStaticInitf1b5962530fa19feabf2bbeeb68fcb49
 {
     public static $files = array (
         '4cdafd4a5191caf078235e7dd119fdaf' => __DIR__ . '/..' . '/flightphp/core/flight/autoload.php',
@@ -15,12 +15,20 @@ class ComposerStaticInitd61a0cb6fcf6ab3ffe7746c206409094
         array (
             'flight\\' => 7,
         ),
+        'A' =>
+        array (
+            'App\\' => 4,
+        ),
     );
 
     public static $prefixDirsPsr4 = array (
         'flight\\' =>
         array (
             0 => __DIR__ . '/..' . '/flightphp/core/flight',
+        ),
+        'App\\' =>
+        array (
+            0 => __DIR__ . '/../..' . '/app',
         ),
     );
 
@@ -32,9 +40,9 @@ class ComposerStaticInitd61a0cb6fcf6ab3ffe7746c206409094
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInitd61a0cb6fcf6ab3ffe7746c206409094::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInitd61a0cb6fcf6ab3ffe7746c206409094::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInitd61a0cb6fcf6ab3ffe7746c206409094::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInitf1b5962530fa19feabf2bbeeb68fcb49::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInitf1b5962530fa19feabf2bbeeb68fcb49::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInitf1b5962530fa19feabf2bbeeb68fcb49::$classMap;
 
         }, null, ClassLoader::class);
     }
