@@ -56,7 +56,7 @@ class TourneeModel
     /** La distance du couple (dépôt, zone) est-elle connue ? */
     public function distanceConnue(int $idDepot, int $idZone): bool
     {
-        $st = $this->db->prepare('SELECT COUNT(*) FROM DISTANCE WHERE ID_DEPOT = ? AND ID_ZONE = ?');
+        $st = $this->db->prepare('SELECT COUNT(*) FROM TRAJET WHERE ID_DEPOT = ? AND ID_ZONE = ?');
         $st->execute([$idDepot, $idZone]);
         return $st->fetchColumn() > 0;
     }

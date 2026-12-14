@@ -1,0 +1,9 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = true
+[remote "origin"]
+	url = git@192.168.20.5:ETU004995/prepa-20261214.git
+	tagOpt = --no-tags
+	fetch = +refs/*:refs/*
+	mirror = true
