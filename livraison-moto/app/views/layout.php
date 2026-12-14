@@ -11,7 +11,7 @@ th{background:#222E76;color:#fff}a{color:#222E76}
 </style>
 </head>
 <body>
-<nav><a href="/">Accueil</a></nav>
+<nav><a href="/">Accueil</a><a href="/tournees">Tournées</a><a href="/tournees/add">Saisir une tournée</a></nav>
 <?= $content ?>
 </body>
 </html>
